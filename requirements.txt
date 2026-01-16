@@ -1,0 +1,6 @@
+viam-sdk==0.66.0
+typing-extensions
+
+# Hardware dependencies for Raspberry Pi / Jetson Nano
+spidev
+RPi.GPIO; platform_machine == "armv7l" or platform_machine == "aarch64"
